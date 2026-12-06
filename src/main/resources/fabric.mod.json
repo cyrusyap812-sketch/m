@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "autospear",
+  "version": "${version}",
+  "name": "AutoSpearSwap",
+  "description": "Quickly swap to your Lunge Spear with one key, lunge dash, and swap back.",	"authors": [
+		"MrDefault"
+	],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "accessWidener": "autospear.accesswidener",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pavitraxd.autospear.AutoSpearClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "autospear.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
